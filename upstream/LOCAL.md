@@ -1,0 +1,1 @@
+Local provider uses an external OpenAI-compatible HTTP inference server bound to 127.0.0.1:8080. No model or inference runtime is bundled. Configure its model name in Sri; API key not required. Local mode has no cloud fallback. Other apps on the device may access the server; use only a trusted server. Device performance and connectivity remain untested.

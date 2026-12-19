@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.example.freefall'; compileSdk 35
- defaultConfig { applicationId 'com.example.freefall'; minSdk 26; targetSdk 35; versionCode 540; versionName '5.4-protocol-alpha' }
+ defaultConfig { applicationId 'com.example.freefall'; minSdk 26; targetSdk 35; versionCode 550; versionName '5.5-local-provider-alpha' }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies { testImplementation 'junit:junit:4.13.2' }
