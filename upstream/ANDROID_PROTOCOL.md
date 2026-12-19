@@ -1,0 +1,1 @@
+Android currently implements a strict subset of upstream commands.py: press #N / click #N and done with optional quoted summary. Element IDs resolve to the current accessibility snapshot and each action requires approval. This is a Java compatibility adapter, not execution of the Python runtime. Coordinate, drawing, focus and indexed typing commands remain unsupported.
