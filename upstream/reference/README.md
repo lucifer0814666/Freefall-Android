@@ -1,0 +1,1 @@
+Unmodified selected upstream source files from https://github.com/walidboulanouar/freefall at commit 67d375713405aab12cea4bc5eadab121d822af71. MIT license included. These are reference sources, not yet packaged or executed in Android. Dependencies and platform adapters remain to be integrated.
