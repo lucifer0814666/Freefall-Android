@@ -1,0 +1,1 @@
+package com.example.freefall; import org.junit.Test; import static org.junit.Assert.*; public class SriWakeTest { @Test public void normalizeSri(){assertEquals("time",Commands.normalize("Hey Sri, time"));assertEquals("type Hello",Commands.normalize("Hey Sri type Hello"));} }
