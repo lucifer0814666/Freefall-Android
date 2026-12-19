@@ -1,0 +1,1 @@
+Voice routing: Hey Sri, screen <goal> or click <goal> opens consent and one-action preview. Stop invalidates pending screen tasks. After approved click, compare visible control signatures; change is not proof of goal completion. No offline LLM, persistent memory, owner authentication, or original Python runtime yet.
