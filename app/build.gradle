@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.example.freefall'; compileSdk 35
- defaultConfig { applicationId 'com.example.freefall'; minSdk 26; targetSdk 35; versionCode 510; versionName '5.1-voice-agent-alpha' }
+ defaultConfig { applicationId 'com.example.freefall'; minSdk 26; targetSdk 35; versionCode 520; versionName '5.2-execution-alpha' }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies { testImplementation 'junit:junit:4.13.2' }
