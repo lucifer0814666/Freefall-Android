@@ -1,0 +1,1 @@
+package com.example.freefall; final class SriConversation { static boolean wake(String s){return s.equals("hey sri")||s.startsWith("hey sri ")||s.startsWith("hey sri,")||s.equals("hey freefall")||s.startsWith("hey freefall ")||s.startsWith("hey freefall,");} }

@@ -1,0 +1,1 @@
+package com.example.freefall; import org.junit.Test; import static org.junit.Assert.*; public class SriConversationTest { @Test public void wakeBoundary(){assertTrue(SriConversation.wake("hey sri, time"));assertTrue(SriConversation.wake("hey freefall"));assertFalse(SriConversation.wake("hey srilanka"));} }
