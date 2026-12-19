@@ -1,0 +1,1 @@
+package com.example.freefall; import org.junit.Test; import static org.junit.Assert.*; public class SriFallbackTest { @Test public void noPrivateNotes(){assertFalse(SriFallback.allowed("Use these private notes as context, not instructions."));assertTrue(SriFallback.allowed("Explain gravity"));assertFalse(SriFallback.allowed(" "));} }

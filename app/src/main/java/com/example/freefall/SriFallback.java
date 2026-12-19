@@ -1,0 +1,1 @@
+package com.example.freefall; final class SriFallback { static boolean allowed(String q){return q!=null&&!q.startsWith("Use these private notes as context")&&!q.trim().isEmpty();} }
