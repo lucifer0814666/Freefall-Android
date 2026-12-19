@@ -1,0 +1,1 @@
+Android-native single-action planner using upstream-inspired click #N grammar. Explicit cloud consent, preview, one-click approval, target revalidation, basic English sensitive-label filter (not a complete safety classifier), stop invalidation. No Python engine, screenshots, autonomous multistep execution, or outcome verification. Physical device tests required.
